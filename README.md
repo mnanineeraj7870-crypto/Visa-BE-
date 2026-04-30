@@ -1,4 +1,4 @@
-# 🧠 Visa Chatbot Backend (FastAPI)
+# Visa Chatbot Backend (FastAPI)
 
 ## Overview
 This is the backend of a Visa Chatbot system built using FastAPI.  
