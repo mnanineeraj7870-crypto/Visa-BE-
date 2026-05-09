@@ -1,0 +1,17 @@
+[
+    {
+        "user_ip": "127.0.0.1",
+        "user_message": "UK visa",
+        "bot_response": "For a UK business visa, you need to provide a purpose of visit in 2-3 lines and your passport for compliance."
+    },
+    {
+        "user_ip": "127.0.0.1",
+        "user_message": "passport why",
+        "bot_response": "passport document need to be given for compliance Visa Rules and Regulations."
+    },
+    {
+        "user_ip": "127.0.0.1",
+        "user_message": "is business visa supported",
+        "bot_response": "Yes, business visas are supported for attending meetings, conferences, trade discussions, and other business-related activities. They require specific documents such as a passport with at least 6 months validity, an invitation letter from the host company, passport-size photographs, and a bank statement. Additionally, you need to provide the purpose of your visit in 2-3 lines and ensure your passport documents are compliant for both UK and Australia business visas."
+    }
+]
